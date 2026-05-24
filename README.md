@@ -225,19 +225,3 @@ Since full fine-tuning is expensive, ScholARA uses:
 
 ---
 
-## 📋 Viva Questions & Answers
-
-**Q: What is RAG?**
-A: Retrieval-Augmented Generation — combining a retrieval system (vector search) with a generative LLM so answers are grounded in actual documents, reducing hallucinations.
-
-**Q: Why FAISS over ChromaDB?**
-A: FAISS is faster for pure similarity search with no persistence overhead; ChromaDB adds metadata filtering which we handle in SQLite.
-
-**Q: How do you prevent hallucinations?**
-A: By injecting retrieved chunks directly into the prompt and instructing the LLM to only answer from provided context. If no relevant chunk found, it says "not found."
-
-**Q: What is sentence-transformers?**
-A: A library for generating dense vector embeddings from text using pre-trained transformer models optimized for semantic similarity.
-
-**Q: Why FastAPI over Flask?**
-A: Async support, automatic OpenAPI docs, Pydantic validation, better performance.
